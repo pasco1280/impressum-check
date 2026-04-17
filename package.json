@@ -1,0 +1,49 @@
+{
+  "name": "impressum-check",
+  "version": "0.1.0",
+  "description": "Audits a German website imprint against § 5 DDG (ex § 5 TMG), § 18 MStV, § 36 VSBG. Flags missing mandatory fields, Postfach-Adressen and stale EU-ODR links. Pure regex/heuristics, zero deps.",
+  "keywords": [
+    "impressum",
+    "ddg",
+    "tmg",
+    "compliance",
+    "germany",
+    "dach",
+    "legal-tech",
+    "abmahnung",
+    "mstv",
+    "vsbg",
+    "digital-services-act",
+    "dsa",
+    "content-moderation"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "README.de.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/patterns.test.js",
+    "demo": "node examples/cli-demo.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pasco1280/impressum-check.git"
+  },
+  "homepage": "https://wrlz.ai",
+  "author": "Pascal Jäger <pascal@wrlz.ai> (https://wrlz.ai)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
